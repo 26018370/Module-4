@@ -40,7 +40,7 @@ print("Sorted by Values:", sorted_by_values)
 ```
 
 ## Sample Output
-<img width="682" height="372" alt="Screenshot 2026-12-12 235958" src="https://github.com/user-attachments/assets/f3d1986b-40db-4e39-b410-3f03fa39f95b" />
+<img width="855" height="287" alt="Screenshot 2026-12-13 000613" src="https://github.com/user-attachments/assets/d5c2d253-7a3b-42ae-81ac-981aac67d52b" />
 
 
 
